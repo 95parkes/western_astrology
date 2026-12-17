@@ -1,0 +1,1394 @@
+{
+  "birth_info": {
+    "local_datetime": "1935-11-19T10:30:00-05:00",
+    "utc_datetime": "1935-11-19T15:30:00+00:00",
+    "latitude_deg": 42.533333,
+    "longitude_deg": -70.933333,
+    "birth_timezone": "America/New_York"
+  },
+  "settings": {
+    "birth_timezone": "America/New_York",
+    "query_timezone": "America/New_York",
+    "query_start_date": "1980-01-01",
+    "query_end_date": "1982-12-31",
+    "query_start_utc": "1980-01-01T05:00:00+00:00",
+    "query_end_utc": "1983-01-01T05:00:00+00:00",
+    "natal_orb_deg": 3.0,
+    "timing_orb_deg": 0.5,
+    "rulership_system": "traditional",
+    "ephemeris_file": "de440s.bsp"
+  },
+  "career_natal_evidence": {
+    "local_datetime": "1935-11-19T10:30:00-05:00",
+    "utc_datetime": "1935-11-19T15:30:00+00:00",
+    "latitude_deg": 42.533333,
+    "longitude_deg": -70.933333,
+    "ephemeris_file": "de440s.bsp",
+    "max_orb_deg": 3.0,
+    "rulership_system": "traditional",
+    "mc": {
+      "longitude_deg": 221.81430467174363,
+      "sign": "Scorpio",
+      "sign_ko": "전갈자리",
+      "degree_in_sign": 11.814304671743628
+    },
+    "tenth_house_cusp": {
+      "longitude_deg": 221.81430467174363,
+      "sign": "Scorpio",
+      "sign_ko": "전갈자리"
+    },
+    "tenth_house_planets": [
+      {
+        "name": "sun",
+        "longitude_deg": 236.376004730777,
+        "sign": "Scorpio",
+        "sign_ko": "전갈자리",
+        "degree_in_sign": 26.376004730776998,
+        "house": 10
+      },
+      {
+        "name": "mercury",
+        "longitude_deg": 224.74375614213915,
+        "sign": "Scorpio",
+        "sign_ko": "전갈자리",
+        "degree_in_sign": 14.743756142139148,
+        "house": 10
+      },
+      {
+        "name": "jupiter",
+        "longitude_deg": 242.32689610981024,
+        "sign": "Sagittarius",
+        "sign_ko": "사수자리",
+        "degree_in_sign": 2.326896109810235,
+        "house": 10
+      }
+    ],
+    "tenth_house_ruler": {
+      "name": "mars",
+      "longitude_deg": 286.4850278928189,
+      "sign": "Capricorn",
+      "sign_ko": "염소자리",
+      "degree_in_sign": 16.48502789281889,
+      "house": 1
+    },
+    "mc_aspects": [
+      {
+        "target_point": "mc",
+        "other_body": "moon",
+        "other_body_sign": "Virgo",
+        "other_body_sign_ko": "처녀자리",
+        "other_body_longitude_deg": 164.01171442908978,
+        "other_body_house": 8,
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "angular_distance_deg": 57.80259024265385,
+        "orb_deg": 2.1974097573461506
+      },
+      {
+        "target_point": "mc",
+        "other_body": "mercury",
+        "other_body_sign": "Scorpio",
+        "other_body_sign_ko": "전갈자리",
+        "other_body_longitude_deg": 224.74375614213915,
+        "other_body_house": 10,
+        "aspect_name": "conjunction",
+        "aspect_angle_deg": 0.0,
+        "angular_distance_deg": 2.92945147039552,
+        "orb_deg": 2.92945147039552
+      }
+    ],
+    "tenth_house_ruler_aspects": [
+      {
+        "target_point": "mars",
+        "other_body": "neptune",
+        "other_body_sign": "Virgo",
+        "other_body_sign_ko": "처녀자리",
+        "other_body_longitude_deg": 166.51779745933462,
+        "other_body_house": 8,
+        "aspect_name": "trine",
+        "aspect_angle_deg": 120.0,
+        "angular_distance_deg": 119.96723043348427,
+        "orb_deg": 0.032769566515725046
+      },
+      {
+        "target_point": "mars",
+        "other_body": "asc",
+        "other_body_sign": "Capricorn",
+        "other_body_sign_ko": "염소자리",
+        "other_body_longitude_deg": 285.6772325594243,
+        "other_body_house": null,
+        "aspect_name": "conjunction",
+        "aspect_angle_deg": 0.0,
+        "angular_distance_deg": 0.8077953333946084,
+        "orb_deg": 0.8077953333946084
+      },
+      {
+        "target_point": "mars",
+        "other_body": "mercury",
+        "other_body_sign": "Scorpio",
+        "other_body_sign_ko": "전갈자리",
+        "other_body_longitude_deg": 224.74375614213915,
+        "other_body_house": 10,
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "angular_distance_deg": 61.74127175067974,
+        "orb_deg": 1.7412717506797435
+      },
+      {
+        "target_point": "mars",
+        "other_body": "moon",
+        "other_body_sign": "Virgo",
+        "other_body_sign_ko": "처녀자리",
+        "other_body_longitude_deg": 164.01171442908978,
+        "other_body_house": 8,
+        "aspect_name": "trine",
+        "aspect_angle_deg": 120.0,
+        "angular_distance_deg": 122.47331346372911,
+        "orb_deg": 2.473313463729113
+      }
+    ]
+  },
+  "career_timing": {
+    "target_bodies": [
+      {
+        "natal_body": "mc",
+        "selection_reasons": [
+          "MC"
+        ]
+      },
+      {
+        "natal_body": "sun",
+        "selection_reasons": [
+          "10하우스 천체"
+        ]
+      },
+      {
+        "natal_body": "mercury",
+        "selection_reasons": [
+          "10하우스 천체"
+        ]
+      },
+      {
+        "natal_body": "jupiter",
+        "selection_reasons": [
+          "10하우스 천체"
+        ]
+      },
+      {
+        "natal_body": "mars",
+        "selection_reasons": [
+          "10하우스 주인"
+        ]
+      }
+    ],
+    "counts": {
+      "true_solar_arc": 7,
+      "naibod_solar_arc": 6,
+      "secondary_progressed_moon": 5,
+      "total": 18
+    },
+    "events": [
+      {
+        "technique": "true_solar_arc",
+        "progressed_body": "pluto",
+        "natal_body": "mc",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 300.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "MC"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": null,
+          "exact_utc": null,
+          "orb_exit_utc": "1980-03-01T23:35:56.782174+00:00",
+          "orb_entry_query_tz": null,
+          "exact_query_tz": null,
+          "orb_exit_query_tz": "1980-03-01T18:35:56.782174-05:00"
+        },
+        "observed_period": {
+          "start_utc": "1980-01-01T05:00:00+00:00",
+          "end_utc": "1980-03-01T23:35:56.782174+00:00",
+          "start_query_tz": "1980-01-01T00:00:00-05:00",
+          "end_query_tz": "1980-03-01T18:35:56.782174-05:00"
+        },
+        "exact_residual_deg": null
+      },
+      {
+        "technique": "true_solar_arc",
+        "progressed_body": "sun",
+        "natal_body": "mc",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 60.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "MC"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1980-02-10T16:54:43.679658+00:00",
+          "exact_utc": "1980-08-07T20:52:15.142942+00:00",
+          "orb_exit_utc": "1981-02-03T00:57:57.877471+00:00",
+          "orb_entry_query_tz": "1980-02-10T11:54:43.679658-05:00",
+          "exact_query_tz": "1980-08-07T16:52:15.142942-04:00",
+          "orb_exit_query_tz": "1981-02-02T19:57:57.877471-05:00"
+        },
+        "observed_period": {
+          "start_utc": "1980-02-10T16:54:43.679658+00:00",
+          "end_utc": "1981-02-03T00:57:57.877471+00:00",
+          "start_query_tz": "1980-02-10T11:54:43.679658-05:00",
+          "end_query_tz": "1981-02-02T19:57:57.877471-05:00"
+        },
+        "exact_residual_deg": 2.7284841053187847e-12
+      },
+      {
+        "technique": "naibod_solar_arc",
+        "progressed_body": "jupiter",
+        "natal_body": "mars",
+        "aspect_name": "conjunction",
+        "aspect_angle_deg": 0.0,
+        "directed_angle_deg": 0.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 주인"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1980-03-05T15:14:47.967668+00:00",
+          "exact_utc": "1980-09-06T21:58:31.761061+00:00",
+          "orb_exit_utc": "1981-03-11T04:42:15.554453+00:00",
+          "orb_entry_query_tz": "1980-03-05T10:14:47.967668-05:00",
+          "exact_query_tz": "1980-09-06T17:58:31.761061-04:00",
+          "orb_exit_query_tz": "1981-03-10T23:42:15.554453-05:00"
+        },
+        "observed_period": {
+          "start_utc": "1980-03-05T15:14:47.967668+00:00",
+          "end_utc": "1981-03-11T04:42:15.554453+00:00",
+          "start_query_tz": "1980-03-05T10:14:47.967668-05:00",
+          "end_query_tz": "1981-03-10T23:42:15.554453-05:00"
+        },
+        "exact_residual_deg": 0.0
+      },
+      {
+        "technique": "true_solar_arc",
+        "progressed_body": "mars",
+        "natal_body": "jupiter",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 90.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1980-07-04T07:33:19.508132+00:00",
+          "exact_utc": "1980-12-30T11:37:27.167459+00:00",
+          "orb_exit_utc": "1981-06-27T15:49:49.549556+00:00",
+          "orb_entry_query_tz": "1980-07-04T03:33:19.508132-04:00",
+          "exact_query_tz": "1980-12-30T06:37:27.167459-05:00",
+          "orb_exit_query_tz": "1981-06-27T11:49:49.549556-04:00"
+        },
+        "observed_period": {
+          "start_utc": "1980-07-04T07:33:19.508132+00:00",
+          "end_utc": "1981-06-27T15:49:49.549556+00:00",
+          "start_query_tz": "1980-07-04T03:33:19.508132-04:00",
+          "end_query_tz": "1981-06-27T11:49:49.549556-04:00"
+        },
+        "exact_residual_deg": 5.144329406903125e-12
+      },
+      {
+        "technique": "naibod_solar_arc",
+        "progressed_body": "pluto",
+        "natal_body": "mc",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 300.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "MC"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1980-07-08T10:12:58.923174+00:00",
+          "exact_utc": "1981-01-09T16:56:42.716567+00:00",
+          "orb_exit_utc": "1981-07-13T23:40:26.509959+00:00",
+          "orb_entry_query_tz": "1980-07-08T06:12:58.923174-04:00",
+          "exact_query_tz": "1981-01-09T11:56:42.716567-05:00",
+          "orb_exit_query_tz": "1981-07-13T19:40:26.509959-04:00"
+        },
+        "observed_period": {
+          "start_utc": "1980-07-08T10:12:58.923174+00:00",
+          "end_utc": "1981-07-13T23:40:26.509959+00:00",
+          "start_query_tz": "1980-07-08T06:12:58.923174-04:00",
+          "end_query_tz": "1981-07-13T19:40:26.509959-04:00"
+        },
+        "exact_residual_deg": 0.0
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "mc",
+        "aspect_name": "opposition",
+        "aspect_angle_deg": 180.0,
+        "directed_angle_deg": 180.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "MC"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1981-02-04T04:08:28.224545+00:00",
+          "exact_utc": "1981-02-17T06:59:51.903423+00:00",
+          "orb_exit_utc": "1981-03-02T09:58:23.711952+00:00",
+          "orb_entry_query_tz": "1981-02-03T23:08:28.224545-05:00",
+          "exact_query_tz": "1981-02-17T01:59:51.903423-05:00",
+          "orb_exit_query_tz": "1981-03-02T04:58:23.711952-05:00"
+        },
+        "observed_period": {
+          "start_utc": "1981-02-04T04:08:28.224545+00:00",
+          "end_utc": "1981-03-02T09:58:23.711952+00:00",
+          "start_query_tz": "1981-02-03T23:08:28.224545-05:00",
+          "end_query_tz": "1981-03-02T04:58:23.711952-05:00"
+        },
+        "exact_residual_deg": -1.3773160389973782e-10
+      },
+      {
+        "technique": "true_solar_arc",
+        "progressed_body": "asc",
+        "natal_body": "jupiter",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 90.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1981-04-19T18:46:28.873382+00:00",
+          "exact_utc": "1981-10-15T23:03:58.078849+00:00",
+          "orb_exit_utc": "1982-04-13T03:29:49.795052+00:00",
+          "orb_entry_query_tz": "1981-04-19T13:46:28.873382-05:00",
+          "exact_query_tz": "1981-10-15T19:03:58.078849-04:00",
+          "orb_exit_query_tz": "1982-04-12T22:29:49.795052-05:00"
+        },
+        "observed_period": {
+          "start_utc": "1981-04-19T18:46:28.873382+00:00",
+          "end_utc": "1982-04-13T03:29:49.795052+00:00",
+          "start_query_tz": "1981-04-19T13:46:28.873382-05:00",
+          "end_query_tz": "1982-04-12T22:29:49.795052-05:00"
+        },
+        "exact_residual_deg": -7.58859641791787e-12
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "mercury",
+        "aspect_name": "opposition",
+        "aspect_angle_deg": 180.0,
+        "directed_angle_deg": 180.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1981-04-22T02:33:55.432223+00:00",
+          "exact_utc": "1981-05-05T06:07:56.042793+00:00",
+          "orb_exit_utc": "1981-05-18T09:49:24.822981+00:00",
+          "orb_entry_query_tz": "1981-04-21T21:33:55.432223-05:00",
+          "exact_query_tz": "1981-05-05T02:07:56.042793-04:00",
+          "orb_exit_query_tz": "1981-05-18T05:49:24.822981-04:00"
+        },
+        "observed_period": {
+          "start_utc": "1981-04-22T02:33:55.432223+00:00",
+          "end_utc": "1981-05-18T09:49:24.822981+00:00",
+          "start_query_tz": "1981-04-21T21:33:55.432223-05:00",
+          "end_query_tz": "1981-05-18T05:49:24.822981-04:00"
+        },
+        "exact_residual_deg": -4.1808334572124295e-11
+      },
+      {
+        "technique": "true_solar_arc",
+        "progressed_body": "venus",
+        "natal_body": "sun",
+        "aspect_name": "conjunction",
+        "aspect_angle_deg": 0.0,
+        "directed_angle_deg": 0.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1981-04-26T18:36:10.469947+00:00",
+          "exact_utc": "1981-10-22T22:53:59.190330+00:00",
+          "orb_exit_utc": "1982-04-20T03:20:10.626687+00:00",
+          "orb_entry_query_tz": "1981-04-26T14:36:10.469947-04:00",
+          "exact_query_tz": "1981-10-22T18:53:59.190330-04:00",
+          "orb_exit_query_tz": "1982-04-19T22:20:10.626687-05:00"
+        },
+        "observed_period": {
+          "start_utc": "1981-04-26T18:36:10.469947+00:00",
+          "end_utc": "1982-04-20T03:20:10.626687+00:00",
+          "start_query_tz": "1981-04-26T14:36:10.469947-04:00",
+          "end_query_tz": "1982-04-19T22:20:10.626687-05:00"
+        },
+        "exact_residual_deg": 4.519051799434237e-12
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "mars",
+        "aspect_name": "trine",
+        "aspect_angle_deg": 120.0,
+        "directed_angle_deg": 120.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 주인"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1981-06-06T22:04:50.982749+00:00",
+          "exact_utc": "1981-06-20T02:05:07.280352+00:00",
+          "orb_exit_utc": "1981-07-03T06:13:03.786232+00:00",
+          "orb_entry_query_tz": "1981-06-06T18:04:50.982749-04:00",
+          "exact_query_tz": "1981-06-19T22:05:07.280352-04:00",
+          "orb_exit_query_tz": "1981-07-03T02:13:03.786232-04:00"
+        },
+        "observed_period": {
+          "start_utc": "1981-06-06T22:04:50.982749+00:00",
+          "end_utc": "1981-07-03T06:13:03.786232+00:00",
+          "start_query_tz": "1981-06-06T18:04:50.982749-04:00",
+          "end_query_tz": "1981-07-03T02:13:03.786232-04:00"
+        },
+        "exact_residual_deg": 1.6186163520615082e-10
+      },
+      {
+        "technique": "naibod_solar_arc",
+        "progressed_body": "sun",
+        "natal_body": "mc",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 60.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "MC"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1981-06-23T00:22:04.699201+00:00",
+          "exact_utc": "1981-12-25T07:05:48.492594+00:00",
+          "orb_exit_utc": "1982-06-28T13:49:32.285986+00:00",
+          "orb_entry_query_tz": "1981-06-22T20:22:04.699201-04:00",
+          "exact_query_tz": "1981-12-25T02:05:48.492594-05:00",
+          "orb_exit_query_tz": "1982-06-28T09:49:32.285986-04:00"
+        },
+        "observed_period": {
+          "start_utc": "1981-06-23T00:22:04.699201+00:00",
+          "end_utc": "1982-06-28T13:49:32.285986+00:00",
+          "start_query_tz": "1981-06-22T20:22:04.699201-04:00",
+          "end_query_tz": "1982-06-28T09:49:32.285986-04:00"
+        },
+        "exact_residual_deg": 0.0
+      },
+      {
+        "technique": "naibod_solar_arc",
+        "progressed_body": "mars",
+        "natal_body": "jupiter",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 90.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1981-11-19T13:29:07.256235+00:00",
+          "exact_utc": "1982-05-23T20:12:51.049628+00:00",
+          "orb_exit_utc": "1982-11-25T02:56:34.843021+00:00",
+          "orb_entry_query_tz": "1981-11-19T08:29:07.256235-05:00",
+          "exact_query_tz": "1982-05-23T16:12:51.049628-04:00",
+          "orb_exit_query_tz": "1982-11-24T21:56:34.843021-05:00"
+        },
+        "observed_period": {
+          "start_utc": "1981-11-19T13:29:07.256235+00:00",
+          "end_utc": "1982-11-25T02:56:34.843021+00:00",
+          "start_query_tz": "1981-11-19T08:29:07.256235-05:00",
+          "end_query_tz": "1982-11-24T21:56:34.843021-05:00"
+        },
+        "exact_residual_deg": 2.842170943040401e-14
+      },
+      {
+        "technique": "true_solar_arc",
+        "progressed_body": "pluto",
+        "natal_body": "mercury",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 300.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1982-01-22T09:32:22.602571+00:00",
+          "exact_utc": "1982-07-20T14:02:52.686575+00:00",
+          "orb_exit_utc": null,
+          "orb_entry_query_tz": "1982-01-22T04:32:22.602571-05:00",
+          "exact_query_tz": "1982-07-20T10:02:52.686575-04:00",
+          "orb_exit_query_tz": null
+        },
+        "observed_period": {
+          "start_utc": "1982-01-22T09:32:22.602571+00:00",
+          "end_utc": "1983-01-01T05:00:00+00:00",
+          "start_query_tz": "1982-01-22T04:32:22.602571-05:00",
+          "end_query_tz": "1983-01-01T00:00:00-05:00"
+        },
+        "exact_residual_deg": 7.958078640513122e-13
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "sun",
+        "aspect_name": "opposition",
+        "aspect_angle_deg": 180.0,
+        "directed_angle_deg": 180.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1982-02-23T10:05:25.570344+00:00",
+          "exact_utc": "1982-03-08T16:48:21.149110+00:00",
+          "orb_exit_utc": "1982-03-21T23:40:07.358272+00:00",
+          "orb_entry_query_tz": "1982-02-23T05:05:25.570344-05:00",
+          "exact_query_tz": "1982-03-08T11:48:21.149110-05:00",
+          "orb_exit_query_tz": "1982-03-21T18:40:07.358272-05:00"
+        },
+        "observed_period": {
+          "start_utc": "1982-02-23T10:05:25.570344+00:00",
+          "end_utc": "1982-03-21T23:40:07.358272+00:00",
+          "start_query_tz": "1982-02-23T05:05:25.570344-05:00",
+          "end_query_tz": "1982-03-21T18:40:07.358272-05:00"
+        },
+        "exact_residual_deg": -1.0169287634198554e-10
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "jupiter",
+        "aspect_name": "opposition",
+        "aspect_angle_deg": 180.0,
+        "directed_angle_deg": 180.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1982-07-31T21:09:12.252447+00:00",
+          "exact_utc": "1982-08-14T05:41:22.336324+00:00",
+          "orb_exit_utc": "1982-08-27T14:23:07.130299+00:00",
+          "orb_entry_query_tz": "1982-07-31T17:09:12.252447-04:00",
+          "exact_query_tz": "1982-08-14T01:41:22.336324-04:00",
+          "orb_exit_query_tz": "1982-08-27T10:23:07.130299-04:00"
+        },
+        "observed_period": {
+          "start_utc": "1982-07-31T21:09:12.252447+00:00",
+          "end_utc": "1982-08-27T14:23:07.130299+00:00",
+          "start_query_tz": "1982-07-31T17:09:12.252447-04:00",
+          "end_query_tz": "1982-08-27T10:23:07.130299-04:00"
+        },
+        "exact_residual_deg": -5.3802295951754786e-11
+      },
+      {
+        "technique": "naibod_solar_arc",
+        "progressed_body": "asc",
+        "natal_body": "jupiter",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 90.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1982-09-14T21:34:44.208714+00:00",
+          "exact_utc": null,
+          "orb_exit_utc": null,
+          "orb_entry_query_tz": "1982-09-14T17:34:44.208714-04:00",
+          "exact_query_tz": null,
+          "orb_exit_query_tz": null
+        },
+        "observed_period": {
+          "start_utc": "1982-09-14T21:34:44.208714+00:00",
+          "end_utc": "1983-01-01T05:00:00+00:00",
+          "start_query_tz": "1982-09-14T17:34:44.208714-04:00",
+          "end_query_tz": "1983-01-01T00:00:00-05:00"
+        },
+        "exact_residual_deg": null
+      },
+      {
+        "technique": "naibod_solar_arc",
+        "progressed_body": "venus",
+        "natal_body": "sun",
+        "aspect_name": "conjunction",
+        "aspect_angle_deg": 0.0,
+        "directed_angle_deg": 0.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1982-09-22T03:07:29.618593+00:00",
+          "exact_utc": null,
+          "orb_exit_utc": null,
+          "orb_entry_query_tz": "1982-09-21T23:07:29.618593-04:00",
+          "exact_query_tz": null,
+          "orb_exit_query_tz": null
+        },
+        "observed_period": {
+          "start_utc": "1982-09-22T03:07:29.618593+00:00",
+          "end_utc": "1983-01-01T05:00:00+00:00",
+          "start_query_tz": "1982-09-21T23:07:29.618593-04:00",
+          "end_query_tz": "1983-01-01T00:00:00-05:00"
+        },
+        "exact_residual_deg": null
+      },
+      {
+        "technique": "true_solar_arc",
+        "progressed_body": "sun",
+        "natal_body": "mercury",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 60.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1982-12-26T11:55:08.600325+00:00",
+          "exact_utc": null,
+          "orb_exit_utc": null,
+          "orb_entry_query_tz": "1982-12-26T06:55:08.600325-05:00",
+          "exact_query_tz": null,
+          "orb_exit_query_tz": null
+        },
+        "observed_period": {
+          "start_utc": "1982-12-26T11:55:08.600325+00:00",
+          "end_utc": "1983-01-01T05:00:00+00:00",
+          "start_query_tz": "1982-12-26T06:55:08.600325-05:00",
+          "end_query_tz": "1983-01-01T00:00:00-05:00"
+        },
+        "exact_residual_deg": null
+      }
+    ],
+    "solar_arc_comparisons": [
+      {
+        "progressed_body": "pluto",
+        "natal_body": "mc",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 300.0,
+        "selection_reasons": [
+          "MC"
+        ],
+        "true_event": {
+          "technique": "true_solar_arc",
+          "progressed_body": "pluto",
+          "natal_body": "mc",
+          "aspect_name": "sextile",
+          "aspect_angle_deg": 60.0,
+          "directed_angle_deg": 300.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "MC"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": null,
+            "exact_utc": null,
+            "orb_exit_utc": "1980-03-01T23:35:56.782174+00:00",
+            "orb_entry_query_tz": null,
+            "exact_query_tz": null,
+            "orb_exit_query_tz": "1980-03-01T18:35:56.782174-05:00"
+          },
+          "observed_period": {
+            "start_utc": "1980-01-01T05:00:00+00:00",
+            "end_utc": "1980-03-01T23:35:56.782174+00:00",
+            "start_query_tz": "1980-01-01T00:00:00-05:00",
+            "end_query_tz": "1980-03-01T18:35:56.782174-05:00"
+          },
+          "exact_residual_deg": null
+        },
+        "naibod_event": {
+          "technique": "naibod_solar_arc",
+          "progressed_body": "pluto",
+          "natal_body": "mc",
+          "aspect_name": "sextile",
+          "aspect_angle_deg": 60.0,
+          "directed_angle_deg": 300.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "MC"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1980-07-08T10:12:58.923174+00:00",
+            "exact_utc": "1981-01-09T16:56:42.716567+00:00",
+            "orb_exit_utc": "1981-07-13T23:40:26.509959+00:00",
+            "orb_entry_query_tz": "1980-07-08T06:12:58.923174-04:00",
+            "exact_query_tz": "1981-01-09T11:56:42.716567-05:00",
+            "orb_exit_query_tz": "1981-07-13T19:40:26.509959-04:00"
+          },
+          "observed_period": {
+            "start_utc": "1980-07-08T10:12:58.923174+00:00",
+            "end_utc": "1981-07-13T23:40:26.509959+00:00",
+            "start_query_tz": "1980-07-08T06:12:58.923174-04:00",
+            "end_query_tz": "1981-07-13T19:40:26.509959-04:00"
+          },
+          "exact_residual_deg": 0.0
+        },
+        "exact_diff_days": null
+      },
+      {
+        "progressed_body": "sun",
+        "natal_body": "mc",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 60.0,
+        "selection_reasons": [
+          "MC"
+        ],
+        "true_event": {
+          "technique": "true_solar_arc",
+          "progressed_body": "sun",
+          "natal_body": "mc",
+          "aspect_name": "sextile",
+          "aspect_angle_deg": 60.0,
+          "directed_angle_deg": 60.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "MC"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1980-02-10T16:54:43.679658+00:00",
+            "exact_utc": "1980-08-07T20:52:15.142942+00:00",
+            "orb_exit_utc": "1981-02-03T00:57:57.877471+00:00",
+            "orb_entry_query_tz": "1980-02-10T11:54:43.679658-05:00",
+            "exact_query_tz": "1980-08-07T16:52:15.142942-04:00",
+            "orb_exit_query_tz": "1981-02-02T19:57:57.877471-05:00"
+          },
+          "observed_period": {
+            "start_utc": "1980-02-10T16:54:43.679658+00:00",
+            "end_utc": "1981-02-03T00:57:57.877471+00:00",
+            "start_query_tz": "1980-02-10T11:54:43.679658-05:00",
+            "end_query_tz": "1981-02-02T19:57:57.877471-05:00"
+          },
+          "exact_residual_deg": 2.7284841053187847e-12
+        },
+        "naibod_event": {
+          "technique": "naibod_solar_arc",
+          "progressed_body": "sun",
+          "natal_body": "mc",
+          "aspect_name": "sextile",
+          "aspect_angle_deg": 60.0,
+          "directed_angle_deg": 60.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "MC"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1981-06-23T00:22:04.699201+00:00",
+            "exact_utc": "1981-12-25T07:05:48.492594+00:00",
+            "orb_exit_utc": "1982-06-28T13:49:32.285986+00:00",
+            "orb_entry_query_tz": "1981-06-22T20:22:04.699201-04:00",
+            "exact_query_tz": "1981-12-25T02:05:48.492594-05:00",
+            "orb_exit_query_tz": "1982-06-28T09:49:32.285986-04:00"
+          },
+          "observed_period": {
+            "start_utc": "1981-06-23T00:22:04.699201+00:00",
+            "end_utc": "1982-06-28T13:49:32.285986+00:00",
+            "start_query_tz": "1981-06-22T20:22:04.699201-04:00",
+            "end_query_tz": "1982-06-28T09:49:32.285986-04:00"
+          },
+          "exact_residual_deg": 0.0
+        },
+        "exact_diff_days": 504.426080435787
+      },
+      {
+        "progressed_body": "jupiter",
+        "natal_body": "mars",
+        "aspect_name": "conjunction",
+        "aspect_angle_deg": 0.0,
+        "directed_angle_deg": 0.0,
+        "selection_reasons": [
+          "10하우스 주인"
+        ],
+        "true_event": null,
+        "naibod_event": {
+          "technique": "naibod_solar_arc",
+          "progressed_body": "jupiter",
+          "natal_body": "mars",
+          "aspect_name": "conjunction",
+          "aspect_angle_deg": 0.0,
+          "directed_angle_deg": 0.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "10하우스 주인"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1980-03-05T15:14:47.967668+00:00",
+            "exact_utc": "1980-09-06T21:58:31.761061+00:00",
+            "orb_exit_utc": "1981-03-11T04:42:15.554453+00:00",
+            "orb_entry_query_tz": "1980-03-05T10:14:47.967668-05:00",
+            "exact_query_tz": "1980-09-06T17:58:31.761061-04:00",
+            "orb_exit_query_tz": "1981-03-10T23:42:15.554453-05:00"
+          },
+          "observed_period": {
+            "start_utc": "1980-03-05T15:14:47.967668+00:00",
+            "end_utc": "1981-03-11T04:42:15.554453+00:00",
+            "start_query_tz": "1980-03-05T10:14:47.967668-05:00",
+            "end_query_tz": "1981-03-10T23:42:15.554453-05:00"
+          },
+          "exact_residual_deg": 0.0
+        },
+        "exact_diff_days": null
+      },
+      {
+        "progressed_body": "mars",
+        "natal_body": "jupiter",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 90.0,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "true_event": {
+          "technique": "true_solar_arc",
+          "progressed_body": "mars",
+          "natal_body": "jupiter",
+          "aspect_name": "square",
+          "aspect_angle_deg": 90.0,
+          "directed_angle_deg": 90.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "10하우스 천체"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1980-07-04T07:33:19.508132+00:00",
+            "exact_utc": "1980-12-30T11:37:27.167459+00:00",
+            "orb_exit_utc": "1981-06-27T15:49:49.549556+00:00",
+            "orb_entry_query_tz": "1980-07-04T03:33:19.508132-04:00",
+            "exact_query_tz": "1980-12-30T06:37:27.167459-05:00",
+            "orb_exit_query_tz": "1981-06-27T11:49:49.549556-04:00"
+          },
+          "observed_period": {
+            "start_utc": "1980-07-04T07:33:19.508132+00:00",
+            "end_utc": "1981-06-27T15:49:49.549556+00:00",
+            "start_query_tz": "1980-07-04T03:33:19.508132-04:00",
+            "end_query_tz": "1981-06-27T11:49:49.549556-04:00"
+          },
+          "exact_residual_deg": 5.144329406903125e-12
+        },
+        "naibod_event": {
+          "technique": "naibod_solar_arc",
+          "progressed_body": "mars",
+          "natal_body": "jupiter",
+          "aspect_name": "square",
+          "aspect_angle_deg": 90.0,
+          "directed_angle_deg": 90.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "10하우스 천체"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1981-11-19T13:29:07.256235+00:00",
+            "exact_utc": "1982-05-23T20:12:51.049628+00:00",
+            "orb_exit_utc": "1982-11-25T02:56:34.843021+00:00",
+            "orb_entry_query_tz": "1981-11-19T08:29:07.256235-05:00",
+            "exact_query_tz": "1982-05-23T16:12:51.049628-04:00",
+            "orb_exit_query_tz": "1982-11-24T21:56:34.843021-05:00"
+          },
+          "observed_period": {
+            "start_utc": "1981-11-19T13:29:07.256235+00:00",
+            "end_utc": "1982-11-25T02:56:34.843021+00:00",
+            "start_query_tz": "1981-11-19T08:29:07.256235-05:00",
+            "end_query_tz": "1982-11-24T21:56:34.843021-05:00"
+          },
+          "exact_residual_deg": 2.842170943040401e-14
+        },
+        "exact_diff_days": 509.35791530288196
+      },
+      {
+        "progressed_body": "asc",
+        "natal_body": "jupiter",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 90.0,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "true_event": {
+          "technique": "true_solar_arc",
+          "progressed_body": "asc",
+          "natal_body": "jupiter",
+          "aspect_name": "square",
+          "aspect_angle_deg": 90.0,
+          "directed_angle_deg": 90.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "10하우스 천체"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1981-04-19T18:46:28.873382+00:00",
+            "exact_utc": "1981-10-15T23:03:58.078849+00:00",
+            "orb_exit_utc": "1982-04-13T03:29:49.795052+00:00",
+            "orb_entry_query_tz": "1981-04-19T13:46:28.873382-05:00",
+            "exact_query_tz": "1981-10-15T19:03:58.078849-04:00",
+            "orb_exit_query_tz": "1982-04-12T22:29:49.795052-05:00"
+          },
+          "observed_period": {
+            "start_utc": "1981-04-19T18:46:28.873382+00:00",
+            "end_utc": "1982-04-13T03:29:49.795052+00:00",
+            "start_query_tz": "1981-04-19T13:46:28.873382-05:00",
+            "end_query_tz": "1982-04-12T22:29:49.795052-05:00"
+          },
+          "exact_residual_deg": -7.58859641791787e-12
+        },
+        "naibod_event": {
+          "technique": "naibod_solar_arc",
+          "progressed_body": "asc",
+          "natal_body": "jupiter",
+          "aspect_name": "square",
+          "aspect_angle_deg": 90.0,
+          "directed_angle_deg": 90.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "10하우스 천체"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1982-09-14T21:34:44.208714+00:00",
+            "exact_utc": null,
+            "orb_exit_utc": null,
+            "orb_entry_query_tz": "1982-09-14T17:34:44.208714-04:00",
+            "exact_query_tz": null,
+            "orb_exit_query_tz": null
+          },
+          "observed_period": {
+            "start_utc": "1982-09-14T21:34:44.208714+00:00",
+            "end_utc": "1983-01-01T05:00:00+00:00",
+            "start_query_tz": "1982-09-14T17:34:44.208714-04:00",
+            "end_query_tz": "1983-01-01T00:00:00-05:00"
+          },
+          "exact_residual_deg": null
+        },
+        "exact_diff_days": null
+      },
+      {
+        "progressed_body": "venus",
+        "natal_body": "sun",
+        "aspect_name": "conjunction",
+        "aspect_angle_deg": 0.0,
+        "directed_angle_deg": 0.0,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "true_event": {
+          "technique": "true_solar_arc",
+          "progressed_body": "venus",
+          "natal_body": "sun",
+          "aspect_name": "conjunction",
+          "aspect_angle_deg": 0.0,
+          "directed_angle_deg": 0.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "10하우스 천체"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1981-04-26T18:36:10.469947+00:00",
+            "exact_utc": "1981-10-22T22:53:59.190330+00:00",
+            "orb_exit_utc": "1982-04-20T03:20:10.626687+00:00",
+            "orb_entry_query_tz": "1981-04-26T14:36:10.469947-04:00",
+            "exact_query_tz": "1981-10-22T18:53:59.190330-04:00",
+            "orb_exit_query_tz": "1982-04-19T22:20:10.626687-05:00"
+          },
+          "observed_period": {
+            "start_utc": "1981-04-26T18:36:10.469947+00:00",
+            "end_utc": "1982-04-20T03:20:10.626687+00:00",
+            "start_query_tz": "1981-04-26T14:36:10.469947-04:00",
+            "end_query_tz": "1982-04-19T22:20:10.626687-05:00"
+          },
+          "exact_residual_deg": 4.519051799434237e-12
+        },
+        "naibod_event": {
+          "technique": "naibod_solar_arc",
+          "progressed_body": "venus",
+          "natal_body": "sun",
+          "aspect_name": "conjunction",
+          "aspect_angle_deg": 0.0,
+          "directed_angle_deg": 0.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "10하우스 천체"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1982-09-22T03:07:29.618593+00:00",
+            "exact_utc": null,
+            "orb_exit_utc": null,
+            "orb_entry_query_tz": "1982-09-21T23:07:29.618593-04:00",
+            "exact_query_tz": null,
+            "orb_exit_query_tz": null
+          },
+          "observed_period": {
+            "start_utc": "1982-09-22T03:07:29.618593+00:00",
+            "end_utc": "1983-01-01T05:00:00+00:00",
+            "start_query_tz": "1982-09-21T23:07:29.618593-04:00",
+            "end_query_tz": "1983-01-01T00:00:00-05:00"
+          },
+          "exact_residual_deg": null
+        },
+        "exact_diff_days": null
+      },
+      {
+        "progressed_body": "pluto",
+        "natal_body": "mercury",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 300.0,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "true_event": {
+          "technique": "true_solar_arc",
+          "progressed_body": "pluto",
+          "natal_body": "mercury",
+          "aspect_name": "sextile",
+          "aspect_angle_deg": 60.0,
+          "directed_angle_deg": 300.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "10하우스 천체"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1982-01-22T09:32:22.602571+00:00",
+            "exact_utc": "1982-07-20T14:02:52.686575+00:00",
+            "orb_exit_utc": null,
+            "orb_entry_query_tz": "1982-01-22T04:32:22.602571-05:00",
+            "exact_query_tz": "1982-07-20T10:02:52.686575-04:00",
+            "orb_exit_query_tz": null
+          },
+          "observed_period": {
+            "start_utc": "1982-01-22T09:32:22.602571+00:00",
+            "end_utc": "1983-01-01T05:00:00+00:00",
+            "start_query_tz": "1982-01-22T04:32:22.602571-05:00",
+            "end_query_tz": "1983-01-01T00:00:00-05:00"
+          },
+          "exact_residual_deg": 7.958078640513122e-13
+        },
+        "naibod_event": null,
+        "exact_diff_days": null
+      },
+      {
+        "progressed_body": "sun",
+        "natal_body": "mercury",
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "directed_angle_deg": 60.0,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "true_event": {
+          "technique": "true_solar_arc",
+          "progressed_body": "sun",
+          "natal_body": "mercury",
+          "aspect_name": "sextile",
+          "aspect_angle_deg": 60.0,
+          "directed_angle_deg": 60.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "10하우스 천체"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1982-12-26T11:55:08.600325+00:00",
+            "exact_utc": null,
+            "orb_exit_utc": null,
+            "orb_entry_query_tz": "1982-12-26T06:55:08.600325-05:00",
+            "exact_query_tz": null,
+            "orb_exit_query_tz": null
+          },
+          "observed_period": {
+            "start_utc": "1982-12-26T11:55:08.600325+00:00",
+            "end_utc": "1983-01-01T05:00:00+00:00",
+            "start_query_tz": "1982-12-26T06:55:08.600325-05:00",
+            "end_query_tz": "1983-01-01T00:00:00-05:00"
+          },
+          "exact_residual_deg": null
+        },
+        "naibod_event": null,
+        "exact_diff_days": null
+      }
+    ]
+  },
+  "event_validation": {
+    "query_timezone": "America/New_York",
+    "query_start_date": "1980-01-01",
+    "query_end_date": "1982-12-31",
+    "query_coverage": [
+      {
+        "technique": "true_solar_arc",
+        "window_start_utc": "1980-01-01T05:00:00+00:00",
+        "window_end_utc": "1983-01-01T05:00:00+00:00",
+        "window_days": 1096.0,
+        "raw_event_count": 7,
+        "merged_interval_count": 1,
+        "covered_days": 1096.0,
+        "coverage_percent": 100.0,
+        "covered_local_days": 1096,
+        "total_local_days": 1096,
+        "date_coverage_percent": 100.0,
+        "merged_intervals": [
+          {
+            "start_utc": "1980-01-01T05:00:00+00:00",
+            "end_utc": "1983-01-01T05:00:00+00:00",
+            "start_query_tz": "1980-01-01T00:00:00-05:00",
+            "end_query_tz": "1983-01-01T00:00:00-05:00"
+          }
+        ]
+      },
+      {
+        "technique": "naibod_solar_arc",
+        "window_start_utc": "1980-01-01T05:00:00+00:00",
+        "window_end_utc": "1983-01-01T05:00:00+00:00",
+        "window_days": 1096.0,
+        "raw_event_count": 6,
+        "merged_interval_count": 1,
+        "covered_days": 1031.5730559297685,
+        "coverage_percent": 94.12162919067232,
+        "covered_local_days": 1032,
+        "total_local_days": 1096,
+        "date_coverage_percent": 94.16058394160584,
+        "merged_intervals": [
+          {
+            "start_utc": "1980-03-05T15:14:47.967668+00:00",
+            "end_utc": "1983-01-01T05:00:00+00:00",
+            "start_query_tz": "1980-03-05T10:14:47.967668-05:00",
+            "end_query_tz": "1983-01-01T00:00:00-05:00"
+          }
+        ]
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "window_start_utc": "1980-01-01T05:00:00+00:00",
+        "window_end_utc": "1983-01-01T05:00:00+00:00",
+        "window_days": 1096.0,
+        "raw_event_count": 5,
+        "merged_interval_count": 5,
+        "covered_days": 132.16822161375,
+        "coverage_percent": 12.059144307823905,
+        "covered_local_days": 139,
+        "total_local_days": 1096,
+        "date_coverage_percent": 12.682481751824817,
+        "merged_intervals": [
+          {
+            "start_utc": "1981-02-04T04:08:28.224545+00:00",
+            "end_utc": "1981-03-02T09:58:23.711952+00:00",
+            "start_query_tz": "1981-02-03T23:08:28.224545-05:00",
+            "end_query_tz": "1981-03-02T04:58:23.711952-05:00"
+          },
+          {
+            "start_utc": "1981-04-22T02:33:55.432223+00:00",
+            "end_utc": "1981-05-18T09:49:24.822981+00:00",
+            "start_query_tz": "1981-04-21T21:33:55.432223-05:00",
+            "end_query_tz": "1981-05-18T05:49:24.822981-04:00"
+          },
+          {
+            "start_utc": "1981-06-06T22:04:50.982749+00:00",
+            "end_utc": "1981-07-03T06:13:03.786232+00:00",
+            "start_query_tz": "1981-06-06T18:04:50.982749-04:00",
+            "end_query_tz": "1981-07-03T02:13:03.786232-04:00"
+          },
+          {
+            "start_utc": "1982-02-23T10:05:25.570344+00:00",
+            "end_utc": "1982-03-21T23:40:07.358272+00:00",
+            "start_query_tz": "1982-02-23T05:05:25.570344-05:00",
+            "end_query_tz": "1982-03-21T18:40:07.358272-05:00"
+          },
+          {
+            "start_utc": "1982-07-31T21:09:12.252447+00:00",
+            "end_utc": "1982-08-27T14:23:07.130299+00:00",
+            "start_query_tz": "1982-07-31T17:09:12.252447-04:00",
+            "end_query_tz": "1982-08-27T10:23:07.130299-04:00"
+          }
+        ]
+      }
+    ],
+    "event_checks": [
+      {
+        "event_date": "1981-04-01",
+        "label": "1981-04-01",
+        "by_technique": [
+          {
+            "technique": "true_solar_arc",
+            "event_date": "1981-04-01",
+            "included": true,
+            "matching_event_count": 1,
+            "matching_contacts": [
+              {
+                "progressed_body": "mars",
+                "natal_body": "jupiter",
+                "aspect_name": "square",
+                "directed_angle_deg": 90.0,
+                "selection_reasons": [
+                  "10하우스 천체"
+                ]
+              }
+            ],
+            "nearest_exact_utc": "1980-12-30T11:37:27.167459+00:00",
+            "nearest_exact_query_tz": "1980-12-30T06:37:27.167459-05:00",
+            "nearest_exact_distance_days": 92,
+            "nearest_exact_signed_days": -92,
+            "nearest_exact_contact": {
+              "progressed_body": "mars",
+              "natal_body": "jupiter",
+              "aspect_name": "square",
+              "directed_angle_deg": 90.0
+            },
+            "coverage_percent": 100.0,
+            "covered_local_days": 1096,
+            "total_local_days": 1096,
+            "date_coverage_percent": 100.0
+          },
+          {
+            "technique": "naibod_solar_arc",
+            "event_date": "1981-04-01",
+            "included": true,
+            "matching_event_count": 1,
+            "matching_contacts": [
+              {
+                "progressed_body": "pluto",
+                "natal_body": "mc",
+                "aspect_name": "sextile",
+                "directed_angle_deg": 300.0,
+                "selection_reasons": [
+                  "MC"
+                ]
+              }
+            ],
+            "nearest_exact_utc": "1981-01-09T16:56:42.716567+00:00",
+            "nearest_exact_query_tz": "1981-01-09T11:56:42.716567-05:00",
+            "nearest_exact_distance_days": 82,
+            "nearest_exact_signed_days": -82,
+            "nearest_exact_contact": {
+              "progressed_body": "pluto",
+              "natal_body": "mc",
+              "aspect_name": "sextile",
+              "directed_angle_deg": 300.0
+            },
+            "coverage_percent": 94.12162919067232,
+            "covered_local_days": 1032,
+            "total_local_days": 1096,
+            "date_coverage_percent": 94.16058394160584
+          },
+          {
+            "technique": "secondary_progressed_moon",
+            "event_date": "1981-04-01",
+            "included": false,
+            "matching_event_count": 0,
+            "matching_contacts": [],
+            "nearest_exact_utc": "1981-05-05T06:07:56.042793+00:00",
+            "nearest_exact_query_tz": "1981-05-05T02:07:56.042793-04:00",
+            "nearest_exact_distance_days": 34,
+            "nearest_exact_signed_days": 34,
+            "nearest_exact_contact": {
+              "progressed_body": "moon",
+              "natal_body": "mercury",
+              "aspect_name": "opposition",
+              "directed_angle_deg": 180.0
+            },
+            "coverage_percent": 12.059144307823905,
+            "covered_local_days": 139,
+            "total_local_days": 1096,
+            "date_coverage_percent": 12.682481751824817
+          }
+        ]
+      }
+    ],
+    "control_periods": [
+      {
+        "label": "1981-01-01 ~ 1981-12-31",
+        "start_date": "1981-01-01",
+        "end_date": "1981-12-31",
+        "window_start_utc": "1981-01-01T05:00:00+00:00",
+        "window_end_utc": "1982-01-01T05:00:00+00:00",
+        "by_technique": [
+          {
+            "technique": "true_solar_arc",
+            "window_start_utc": "1981-01-01T05:00:00+00:00",
+            "window_end_utc": "1982-01-01T05:00:00+00:00",
+            "window_days": 365.0,
+            "raw_event_count": 4,
+            "merged_interval_count": 1,
+            "covered_days": 365.0,
+            "coverage_percent": 100.0,
+            "covered_local_days": 365,
+            "total_local_days": 365,
+            "date_coverage_percent": 100.0,
+            "merged_intervals": [
+              {
+                "start_utc": "1981-01-01T05:00:00+00:00",
+                "end_utc": "1982-01-01T05:00:00+00:00",
+                "start_query_tz": "1981-01-01T00:00:00-05:00",
+                "end_query_tz": "1982-01-01T00:00:00-05:00"
+              }
+            ]
+          },
+          {
+            "technique": "naibod_solar_arc",
+            "window_start_utc": "1981-01-01T05:00:00+00:00",
+            "window_end_utc": "1982-01-01T05:00:00+00:00",
+            "window_days": 365.0,
+            "raw_event_count": 4,
+            "merged_interval_count": 1,
+            "covered_days": 365.0,
+            "coverage_percent": 100.0,
+            "covered_local_days": 365,
+            "total_local_days": 365,
+            "date_coverage_percent": 100.0,
+            "merged_intervals": [
+              {
+                "start_utc": "1981-01-01T05:00:00+00:00",
+                "end_utc": "1982-01-01T05:00:00+00:00",
+                "start_query_tz": "1981-01-01T00:00:00-05:00",
+                "end_query_tz": "1982-01-01T00:00:00-05:00"
+              }
+            ]
+          },
+          {
+            "technique": "secondary_progressed_moon",
+            "window_start_utc": "1981-01-01T05:00:00+00:00",
+            "window_end_utc": "1982-01-01T05:00:00+00:00",
+            "window_days": 365.0,
+            "raw_event_count": 3,
+            "merged_interval_count": 3,
+            "covered_days": 78.88446390796295,
+            "coverage_percent": 21.61218189259259,
+            "covered_local_days": 84,
+            "total_local_days": 365,
+            "date_coverage_percent": 23.013698630136986,
+            "merged_intervals": [
+              {
+                "start_utc": "1981-02-04T04:08:28.224545+00:00",
+                "end_utc": "1981-03-02T09:58:23.711952+00:00",
+                "start_query_tz": "1981-02-03T23:08:28.224545-05:00",
+                "end_query_tz": "1981-03-02T04:58:23.711952-05:00"
+              },
+              {
+                "start_utc": "1981-04-22T02:33:55.432223+00:00",
+                "end_utc": "1981-05-18T09:49:24.822981+00:00",
+                "start_query_tz": "1981-04-21T21:33:55.432223-05:00",
+                "end_query_tz": "1981-05-18T05:49:24.822981-04:00"
+              },
+              {
+                "start_utc": "1981-06-06T22:04:50.982749+00:00",
+                "end_utc": "1981-07-03T06:13:03.786232+00:00",
+                "start_query_tz": "1981-06-06T18:04:50.982749-04:00",
+                "end_query_tz": "1981-07-03T02:13:03.786232-04:00"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

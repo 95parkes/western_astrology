@@ -1,0 +1,6 @@
+case_id,person,organization,birth_date,birth_time,birth_place,rodden_rating,birth_source_status,promotion_type,announcement_date,appointment_date,effective_date,effective_date_source,regular_schedule_status,regular_schedule_start,regular_schedule_end,regular_schedule_notice_date,calculation_status,judgment
+C3-N01,Robert Iger,Disney,미확인,미확인,미확인,미확인,출생시각 미상,사내 승진성,미확인,미확인,2005-10-02,SEC 제출 계약서,미확인,미확인,미확인,미확인,계산 보류,출생시각 및 정기인사 기간 미확인
+C3-N02,Jamie Dimon,JPMorgan Chase,미확인,미확인,미확인,미확인,출생시각 미상,사내 승진성,2005-10-19,미확인,2005-12-31,SEC 8-K,미확인,미확인,미확인,미확인,계산 보류,출생시각 미상; 발표일과 효력일 사이를 정기인사 기간으로 추정하지 않음
+C3-N03,Indra Nooyi,PepsiCo,미확인,미확인,미확인,미확인,신뢰할 출생시각 미확보,사내 승진성,미확인,미확인,2006-10-01,SEC 제출 보도자료,미확인,미확인,미확인,미확인,계산 보류,출생시각 및 정기인사 기간 미확인
+C3-N04,Ursula Burns,Xerox,미확인,미확인,미확인,미확인,출생시각 미상,사내 승진성,미확인,미확인,2009-07-01,SEC 제출 승계 자료,미확인,미확인,미확인,미확인,계산 보류,출생시각 및 정기인사 기간 미확인
+C3-N05,Steve Ballmer,Microsoft,미확인,미확인,미확인,미확인,신뢰할 출생시각 미확보,사내 승진성,미확인,미확인,2000-01-13,Microsoft 공식 연혁,미확인,미확인,미확인,미확인,계산 보류,출생시각 및 정기인사 기간 미확인

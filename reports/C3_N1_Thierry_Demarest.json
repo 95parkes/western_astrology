@@ -1,0 +1,544 @@
+{
+  "birth_info": {
+    "local_datetime": "1945-12-18T12:35:00+01:00",
+    "utc_datetime": "1945-12-18T11:35:00+00:00",
+    "latitude_deg": 48.8396154,
+    "longitude_deg": 2.3957517,
+    "birth_timezone": "Europe/Paris"
+  },
+  "settings": {
+    "birth_timezone": "Europe/Paris",
+    "query_timezone": "Europe/Paris",
+    "query_start_date": "1994-01-01",
+    "query_end_date": "1996-12-31",
+    "query_start_utc": "1993-12-31T23:00:00+00:00",
+    "query_end_utc": "1996-12-31T23:00:00+00:00",
+    "natal_orb_deg": 3.0,
+    "timing_orb_deg": 0.5,
+    "rulership_system": "traditional",
+    "ephemeris_file": "de440s.bsp"
+  },
+  "career_natal_evidence": {
+    "local_datetime": "1945-12-18T12:35:00+01:00",
+    "utc_datetime": "1945-12-18T11:35:00+00:00",
+    "latitude_deg": 48.8396154,
+    "longitude_deg": 2.3957517,
+    "ephemeris_file": "de440s.bsp",
+    "max_orb_deg": 3.0,
+    "rulership_system": "traditional",
+    "mc": {
+      "longitude_deg": 263.5032718087661,
+      "sign": "Sagittarius",
+      "sign_ko": "사수자리",
+      "degree_in_sign": 23.5032718087661
+    },
+    "tenth_house_cusp": {
+      "longitude_deg": 263.5032718087661,
+      "sign": "Sagittarius",
+      "sign_ko": "사수자리"
+    },
+    "tenth_house_planets": [
+      {
+        "name": "sun",
+        "longitude_deg": 266.2051077696445,
+        "sign": "Sagittarius",
+        "sign_ko": "사수자리",
+        "degree_in_sign": 26.205107769644485,
+        "house": 10
+      }
+    ],
+    "tenth_house_ruler": {
+      "name": "jupiter",
+      "longitude_deg": 203.0152794011729,
+      "sign": "Libra",
+      "sign_ko": "천칭자리",
+      "degree_in_sign": 23.015279401172904,
+      "house": 7
+    },
+    "mc_aspects": [
+      {
+        "target_point": "mc",
+        "other_body": "jupiter",
+        "other_body_sign": "Libra",
+        "other_body_sign_ko": "천칭자리",
+        "other_body_longitude_deg": 203.0152794011729,
+        "other_body_house": 7,
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "angular_distance_deg": 60.4879924075932,
+        "orb_deg": 0.48799240759319673
+      },
+      {
+        "target_point": "mc",
+        "other_body": "sun",
+        "other_body_sign": "Sagittarius",
+        "other_body_sign_ko": "사수자리",
+        "other_body_longitude_deg": 266.2051077696445,
+        "other_body_house": 10,
+        "aspect_name": "conjunction",
+        "aspect_angle_deg": 0.0,
+        "angular_distance_deg": 2.701835960878384,
+        "orb_deg": 2.701835960878384
+      }
+    ],
+    "tenth_house_ruler_aspects": [
+      {
+        "target_point": "jupiter",
+        "other_body": "saturn",
+        "other_body_sign": "Cancer",
+        "other_body_sign_ko": "게자리",
+        "other_body_longitude_deg": 113.35858632035637,
+        "other_body_house": 5,
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "angular_distance_deg": 89.65669308081654,
+        "orb_deg": 0.3433069191834619
+      },
+      {
+        "target_point": "jupiter",
+        "other_body": "mc",
+        "other_body_sign": "Sagittarius",
+        "other_body_sign_ko": "사수자리",
+        "other_body_longitude_deg": 263.5032718087661,
+        "other_body_house": null,
+        "aspect_name": "sextile",
+        "aspect_angle_deg": 60.0,
+        "angular_distance_deg": 60.4879924075932,
+        "orb_deg": 0.48799240759319673
+      }
+    ]
+  },
+  "career_timing": {
+    "target_bodies": [
+      {
+        "natal_body": "mc",
+        "selection_reasons": [
+          "MC"
+        ]
+      },
+      {
+        "natal_body": "sun",
+        "selection_reasons": [
+          "10하우스 천체"
+        ]
+      },
+      {
+        "natal_body": "jupiter",
+        "selection_reasons": [
+          "10하우스 주인"
+        ]
+      }
+    ],
+    "counts": {
+      "true_solar_arc": 1,
+      "naibod_solar_arc": 0,
+      "secondary_progressed_moon": 5,
+      "total": 6
+    },
+    "events": [
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "mc",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 90.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "MC"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1994-08-18T21:15:07.369544+00:00",
+          "exact_utc": "1994-08-31T23:51:49.846929+00:00",
+          "orb_exit_utc": "1994-09-14T02:21:33.433159+00:00",
+          "orb_entry_query_tz": "1994-08-18T23:15:07.369544+02:00",
+          "exact_query_tz": "1994-09-01T01:51:49.846929+02:00",
+          "orb_exit_query_tz": "1994-09-14T04:21:33.433159+02:00"
+        },
+        "observed_period": {
+          "start_utc": "1994-08-18T21:15:07.369544+00:00",
+          "end_utc": "1994-09-14T02:21:33.433159+00:00",
+          "start_query_tz": "1994-08-18T23:15:07.369544+02:00",
+          "end_query_tz": "1994-09-14T04:21:33.433159+02:00"
+        },
+        "exact_residual_deg": -1.1937117960769683e-12
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "sun",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 90.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1994-10-28T15:57:05.695548+00:00",
+          "exact_utc": "1994-11-10T17:57:23.805869+00:00",
+          "orb_exit_utc": "1994-11-23T19:51:18.783353+00:00",
+          "orb_entry_query_tz": "1994-10-28T16:57:05.695548+01:00",
+          "exact_query_tz": "1994-11-10T18:57:23.805869+01:00",
+          "orb_exit_query_tz": "1994-11-23T20:51:18.783353+01:00"
+        },
+        "observed_period": {
+          "start_utc": "1994-10-28T15:57:05.695548+00:00",
+          "end_utc": "1994-11-23T19:51:18.783353+00:00",
+          "start_query_tz": "1994-10-28T16:57:05.695548+01:00",
+          "end_query_tz": "1994-11-23T20:51:18.783353+01:00"
+        },
+        "exact_residual_deg": -2.006572685786523e-11
+      },
+      {
+        "technique": "true_solar_arc",
+        "progressed_body": "mars",
+        "natal_body": "mc",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 270.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "MC"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1996-02-12T00:08:54.594095+00:00",
+          "exact_utc": "1996-08-10T05:59:45.833198+00:00",
+          "orb_exit_utc": null,
+          "orb_entry_query_tz": "1996-02-12T01:08:54.594095+01:00",
+          "exact_query_tz": "1996-08-10T07:59:45.833198+02:00",
+          "orb_exit_query_tz": null
+        },
+        "observed_period": {
+          "start_utc": "1996-02-12T00:08:54.594095+00:00",
+          "end_utc": "1996-12-31T23:00:00+00:00",
+          "start_query_tz": "1996-02-12T01:08:54.594095+01:00",
+          "end_query_tz": "1997-01-01T00:00:00+01:00"
+        },
+        "exact_residual_deg": 1.1993961379630491e-11
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "jupiter",
+        "aspect_name": "opposition",
+        "aspect_angle_deg": 180.0,
+        "directed_angle_deg": 180.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 주인"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1996-09-24T15:04:22.076582+00:00",
+          "exact_utc": "1996-10-07T13:37:29.641346+00:00",
+          "orb_exit_utc": "1996-10-20T12:08:59.097324+00:00",
+          "orb_entry_query_tz": "1996-09-24T17:04:22.076582+02:00",
+          "exact_query_tz": "1996-10-07T15:37:29.641346+02:00",
+          "orb_exit_query_tz": "1996-10-20T14:08:59.097324+02:00"
+        },
+        "observed_period": {
+          "start_utc": "1996-09-24T15:04:22.076582+00:00",
+          "end_utc": "1996-10-20T12:08:59.097324+00:00",
+          "start_query_tz": "1996-09-24T17:04:22.076582+02:00",
+          "end_query_tz": "1996-10-20T14:08:59.097324+02:00"
+        },
+        "exact_residual_deg": -5.979927664157003e-11
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "mc",
+        "aspect_name": "trine",
+        "aspect_angle_deg": 120.0,
+        "directed_angle_deg": 120.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "MC"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1996-10-07T06:10:02.129223+00:00",
+          "exact_utc": "1996-10-20T04:41:33.894527+00:00",
+          "orb_exit_utc": "1996-11-02T03:11:31.427386+00:00",
+          "orb_entry_query_tz": "1996-10-07T08:10:02.129223+02:00",
+          "exact_query_tz": "1996-10-20T06:41:33.894527+02:00",
+          "orb_exit_query_tz": "1996-11-02T04:11:31.427386+01:00"
+        },
+        "observed_period": {
+          "start_utc": "1996-10-07T06:10:02.129223+00:00",
+          "end_utc": "1996-11-02T03:11:31.427386+00:00",
+          "start_query_tz": "1996-10-07T08:10:02.129223+02:00",
+          "end_query_tz": "1996-11-02T04:11:31.427386+01:00"
+        },
+        "exact_residual_deg": 9.9333874459262e-11
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "progressed_body": "moon",
+        "natal_body": "sun",
+        "aspect_name": "trine",
+        "aspect_angle_deg": 120.0,
+        "directed_angle_deg": 120.0,
+        "orb_deg": 0.5,
+        "selection_reasons": [
+          "10하우스 천체"
+        ],
+        "actual_boundaries": {
+          "orb_entry_utc": "1996-12-16T03:50:53.845027+00:00",
+          "exact_utc": "1996-12-29T02:14:42.415901+00:00",
+          "orb_exit_utc": null,
+          "orb_entry_query_tz": "1996-12-16T04:50:53.845027+01:00",
+          "exact_query_tz": "1996-12-29T03:14:42.415901+01:00",
+          "orb_exit_query_tz": null
+        },
+        "observed_period": {
+          "start_utc": "1996-12-16T03:50:53.845027+00:00",
+          "end_utc": "1996-12-31T23:00:00+00:00",
+          "start_query_tz": "1996-12-16T04:50:53.845027+01:00",
+          "end_query_tz": "1997-01-01T00:00:00+01:00"
+        },
+        "exact_residual_deg": -6.801315066695679e-11
+      }
+    ],
+    "solar_arc_comparisons": [
+      {
+        "progressed_body": "mars",
+        "natal_body": "mc",
+        "aspect_name": "square",
+        "aspect_angle_deg": 90.0,
+        "directed_angle_deg": 270.0,
+        "selection_reasons": [
+          "MC"
+        ],
+        "true_event": {
+          "technique": "true_solar_arc",
+          "progressed_body": "mars",
+          "natal_body": "mc",
+          "aspect_name": "square",
+          "aspect_angle_deg": 90.0,
+          "directed_angle_deg": 270.0,
+          "orb_deg": 0.5,
+          "selection_reasons": [
+            "MC"
+          ],
+          "actual_boundaries": {
+            "orb_entry_utc": "1996-02-12T00:08:54.594095+00:00",
+            "exact_utc": "1996-08-10T05:59:45.833198+00:00",
+            "orb_exit_utc": null,
+            "orb_entry_query_tz": "1996-02-12T01:08:54.594095+01:00",
+            "exact_query_tz": "1996-08-10T07:59:45.833198+02:00",
+            "orb_exit_query_tz": null
+          },
+          "observed_period": {
+            "start_utc": "1996-02-12T00:08:54.594095+00:00",
+            "end_utc": "1996-12-31T23:00:00+00:00",
+            "start_query_tz": "1996-02-12T01:08:54.594095+01:00",
+            "end_query_tz": "1997-01-01T00:00:00+01:00"
+          },
+          "exact_residual_deg": 1.1993961379630491e-11
+        },
+        "naibod_event": null,
+        "exact_diff_days": null
+      }
+    ]
+  },
+  "event_validation": {
+    "query_timezone": "Europe/Paris",
+    "query_start_date": "1994-01-01",
+    "query_end_date": "1996-12-31",
+    "query_coverage": [
+      {
+        "technique": "true_solar_arc",
+        "window_start_utc": "1993-12-31T23:00:00+00:00",
+        "window_end_utc": "1996-12-31T23:00:00+00:00",
+        "window_days": 1096.0,
+        "raw_event_count": 1,
+        "merged_interval_count": 1,
+        "covered_days": 323.95214590167825,
+        "coverage_percent": 29.557677545773565,
+        "covered_local_days": 324,
+        "total_local_days": 1096,
+        "date_coverage_percent": 29.56204379562044,
+        "merged_intervals": [
+          {
+            "start_utc": "1996-02-12T00:08:54.594095+00:00",
+            "end_utc": "1996-12-31T23:00:00+00:00",
+            "start_query_tz": "1996-02-12T01:08:54.594095+01:00",
+            "end_query_tz": "1997-01-01T00:00:00+01:00"
+          }
+        ]
+      },
+      {
+        "technique": "naibod_solar_arc",
+        "window_start_utc": "1993-12-31T23:00:00+00:00",
+        "window_end_utc": "1996-12-31T23:00:00+00:00",
+        "window_days": 1096.0,
+        "raw_event_count": 0,
+        "merged_interval_count": 0,
+        "covered_days": 0.0,
+        "coverage_percent": 0.0,
+        "covered_local_days": 0,
+        "total_local_days": 1096,
+        "date_coverage_percent": 0.0,
+        "merged_intervals": []
+      },
+      {
+        "technique": "secondary_progressed_moon",
+        "window_start_utc": "1993-12-31T23:00:00+00:00",
+        "window_end_utc": "1996-12-31T23:00:00+00:00",
+        "window_days": 1096.0,
+        "raw_event_count": 5,
+        "merged_interval_count": 4,
+        "covered_days": 106.67841038422455,
+        "coverage_percent": 9.73343160440005,
+        "covered_local_days": 111,
+        "total_local_days": 1096,
+        "date_coverage_percent": 10.127737226277372,
+        "merged_intervals": [
+          {
+            "start_utc": "1994-08-18T21:15:07.369544+00:00",
+            "end_utc": "1994-09-14T02:21:33.433159+00:00",
+            "start_query_tz": "1994-08-18T23:15:07.369544+02:00",
+            "end_query_tz": "1994-09-14T04:21:33.433159+02:00"
+          },
+          {
+            "start_utc": "1994-10-28T15:57:05.695548+00:00",
+            "end_utc": "1994-11-23T19:51:18.783353+00:00",
+            "start_query_tz": "1994-10-28T16:57:05.695548+01:00",
+            "end_query_tz": "1994-11-23T20:51:18.783353+01:00"
+          },
+          {
+            "start_utc": "1996-09-24T15:04:22.076582+00:00",
+            "end_utc": "1996-11-02T03:11:31.427386+00:00",
+            "start_query_tz": "1996-09-24T17:04:22.076582+02:00",
+            "end_query_tz": "1996-11-02T04:11:31.427386+01:00"
+          },
+          {
+            "start_utc": "1996-12-16T03:50:53.845027+00:00",
+            "end_utc": "1996-12-31T23:00:00+00:00",
+            "start_query_tz": "1996-12-16T04:50:53.845027+01:00",
+            "end_query_tz": "1997-01-01T00:00:00+01:00"
+          }
+        ]
+      }
+    ],
+    "event_checks": [
+      {
+        "event_date": "1995-05-31",
+        "label": "1995-05-31",
+        "by_technique": [
+          {
+            "technique": "true_solar_arc",
+            "event_date": "1995-05-31",
+            "included": false,
+            "matching_event_count": 0,
+            "matching_contacts": [],
+            "nearest_exact_utc": "1996-08-10T05:59:45.833198+00:00",
+            "nearest_exact_query_tz": "1996-08-10T07:59:45.833198+02:00",
+            "nearest_exact_distance_days": 437,
+            "nearest_exact_signed_days": 437,
+            "nearest_exact_contact": {
+              "progressed_body": "mars",
+              "natal_body": "mc",
+              "aspect_name": "square",
+              "directed_angle_deg": 270.0
+            },
+            "coverage_percent": 29.557677545773565,
+            "covered_local_days": 324,
+            "total_local_days": 1096,
+            "date_coverage_percent": 29.56204379562044
+          },
+          {
+            "technique": "naibod_solar_arc",
+            "event_date": "1995-05-31",
+            "included": false,
+            "matching_event_count": 0,
+            "matching_contacts": [],
+            "nearest_exact_utc": null,
+            "nearest_exact_query_tz": null,
+            "nearest_exact_distance_days": null,
+            "nearest_exact_signed_days": null,
+            "nearest_exact_contact": null,
+            "coverage_percent": 0.0,
+            "covered_local_days": 0,
+            "total_local_days": 1096,
+            "date_coverage_percent": 0.0
+          },
+          {
+            "technique": "secondary_progressed_moon",
+            "event_date": "1995-05-31",
+            "included": false,
+            "matching_event_count": 0,
+            "matching_contacts": [],
+            "nearest_exact_utc": "1994-11-10T17:57:23.805869+00:00",
+            "nearest_exact_query_tz": "1994-11-10T18:57:23.805869+01:00",
+            "nearest_exact_distance_days": 202,
+            "nearest_exact_signed_days": -202,
+            "nearest_exact_contact": {
+              "progressed_body": "moon",
+              "natal_body": "sun",
+              "aspect_name": "square",
+              "directed_angle_deg": 90.0
+            },
+            "coverage_percent": 9.73343160440005,
+            "covered_local_days": 111,
+            "total_local_days": 1096,
+            "date_coverage_percent": 10.127737226277372
+          }
+        ]
+      }
+    ],
+    "control_periods": [
+      {
+        "label": "1995-01-01 ~ 1995-12-31",
+        "start_date": "1995-01-01",
+        "end_date": "1995-12-31",
+        "window_start_utc": "1994-12-31T23:00:00+00:00",
+        "window_end_utc": "1995-12-31T23:00:00+00:00",
+        "by_technique": [
+          {
+            "technique": "true_solar_arc",
+            "window_start_utc": "1994-12-31T23:00:00+00:00",
+            "window_end_utc": "1995-12-31T23:00:00+00:00",
+            "window_days": 365.0,
+            "raw_event_count": 0,
+            "merged_interval_count": 0,
+            "covered_days": 0.0,
+            "coverage_percent": 0.0,
+            "covered_local_days": 0,
+            "total_local_days": 365,
+            "date_coverage_percent": 0.0,
+            "merged_intervals": []
+          },
+          {
+            "technique": "naibod_solar_arc",
+            "window_start_utc": "1994-12-31T23:00:00+00:00",
+            "window_end_utc": "1995-12-31T23:00:00+00:00",
+            "window_days": 365.0,
+            "raw_event_count": 0,
+            "merged_interval_count": 0,
+            "covered_days": 0.0,
+            "coverage_percent": 0.0,
+            "covered_local_days": 0,
+            "total_local_days": 365,
+            "date_coverage_percent": 0.0,
+            "merged_intervals": []
+          },
+          {
+            "technique": "secondary_progressed_moon",
+            "window_start_utc": "1994-12-31T23:00:00+00:00",
+            "window_end_utc": "1995-12-31T23:00:00+00:00",
+            "window_days": 365.0,
+            "raw_event_count": 0,
+            "merged_interval_count": 0,
+            "covered_days": 0.0,
+            "coverage_percent": 0.0,
+            "covered_local_days": 0,
+            "total_local_days": 365,
+            "date_coverage_percent": 0.0,
+            "merged_intervals": []
+          }
+        ]
+      }
+    ]
+  }
+}
