@@ -15,13 +15,17 @@ class StreamlitAppTests(unittest.TestCase):
 
         self.assertEqual(len(app.exception), 0)
         self.assertEqual(app.title[0].value, "돈 버는 운")
-        self.assertIn("연봉 인상 적격 사례 1건", app.warning[0].value)
-        self.assertIn("성과급 실제 지급 적격 사례 0건", app.warning[0].value)
-        self.assertIn("Streamlit 호스팅 서버로 전송", app.info[0].value)
-        self.assertIn("운영·로그 처리", app.info[0].value)
-        self.assertNotIn("개인정보", app.info[0].value)
+        self.assertIn("연봉 인상 1건", app.warning[0].value)
+        self.assertIn("성과급 0건", app.warning[0].value)
+        self.assertIn("앱에 저장되지 않습니다", app.info[0].value)
         self.assertEqual(len(app.checkbox), 0)
         self.assertNotIn("회사", [widget.label for widget in app.text_input])
+        self.assertFalse(any("출생지 위도" == widget.label for widget in app.text_input))
+        self.assertFalse(any("출생지 경도" == widget.label for widget in app.text_input))
+        self.assertFalse(any("출생지 시간대" == widget.label for widget in app.text_input))
+        self.assertFalse(any("조회 시간대" == widget.label for widget in app.text_input))
+        self.assertFalse(any("출생 오브" in widget.label for widget in app.text_input))
+        self.assertFalse(any("시기 오브" in widget.label for widget in app.text_input))
 
     def test_event_type_change_switches_and_clears_reference_date(self) -> None:
         app = AppTest.from_file(str(APP_PATH)).run()
@@ -31,12 +35,12 @@ class StreamlitAppTests(unittest.TestCase):
         reference_date.set_value("2027-01-05")
         app.run()
 
-        app.selectbox[0].select("성과급 지급").run()
+        app.selectbox[0].select("성과급을 실제로 받은 날").run()
         reference_date = next(
             widget for widget in app.text_input if widget.key == "income_reference_date"
         )
 
-        self.assertEqual(reference_date.label, "성과급 실제 지급일")
+        self.assertEqual(reference_date.label, "성과급을 실제로 받은 날")
         self.assertEqual(reference_date.value, "")
         self.assertEqual(len(app.exception), 0)
 
@@ -51,9 +55,9 @@ class StreamlitAppTests(unittest.TestCase):
     def test_query_period_over_five_years_is_rejected(self) -> None:
         app = AppTest.from_file(str(APP_PATH)).run()
         for widget in app.text_input:
-            if widget.label == "조회 시작일":
+            if widget.label == "처음 보는 날":
                 widget.set_value("2021-01-01")
-            elif widget.label == "조회 종료일":
+            elif widget.label == "마지막 보는 날":
                 widget.set_value("2026-01-01")
         app.form_submit_button[0].click().run()
 
@@ -63,9 +67,9 @@ class StreamlitAppTests(unittest.TestCase):
     def test_five_calendar_years_are_allowed_from_leap_day_start(self) -> None:
         app = AppTest.from_file(str(APP_PATH)).run()
         for widget in app.text_input:
-            if widget.label == "조회 시작일":
+            if widget.label == "처음 보는 날":
                 widget.set_value("2024-02-29")
-            elif widget.label == "조회 종료일":
+            elif widget.label == "마지막 보는 날":
                 widget.set_value("2029-02-27")
         app.form_submit_button[0].click().run()
 
@@ -75,9 +79,9 @@ class StreamlitAppTests(unittest.TestCase):
     def test_calculation_has_ten_second_session_cooldown(self) -> None:
         app = AppTest.from_file(str(APP_PATH)).run()
         for widget in app.text_input:
-            if widget.label == "조회 시작일":
+            if widget.label == "처음 보는 날":
                 widget.set_value("2027-01-01")
-            elif widget.label == "조회 종료일":
+            elif widget.label == "마지막 보는 날":
                 widget.set_value("2027-01-01")
         app.form_submit_button[0].click().run()
         self.assertEqual(len(app.exception), 0)

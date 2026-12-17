@@ -15,6 +15,30 @@ TECHNIQUE_LABELS = {
 }
 MAX_QUERY_YEARS = 5
 RATE_LIMIT_SECONDS = 10
+BIRTHPLACE_PRESETS = {
+    "서울": ("37.5665", "126.9780", "Asia/Seoul"),
+    "부산": ("35.1796", "129.0756", "Asia/Seoul"),
+    "대구": ("35.8714", "128.6014", "Asia/Seoul"),
+    "인천": ("37.4563", "126.7052", "Asia/Seoul"),
+    "광주": ("35.1595", "126.8526", "Asia/Seoul"),
+    "대전": ("36.3504", "127.3845", "Asia/Seoul"),
+    "울산": ("35.5384", "129.3114", "Asia/Seoul"),
+    "세종": ("36.4800", "127.2890", "Asia/Seoul"),
+    "제주": ("33.4996", "126.5312", "Asia/Seoul"),
+}
+
+BIRTHPLACE_PRESETS = {
+    "서울": ("37.5665", "126.9780", "Asia/Seoul"),
+    "부산": ("35.1796", "129.0756", "Asia/Seoul"),
+    "대구": ("35.8714", "128.6014", "Asia/Seoul"),
+    "인천": ("37.4563", "126.7052", "Asia/Seoul"),
+    "광주": ("35.1595", "126.8526", "Asia/Seoul"),
+    "대전": ("36.3504", "127.3845", "Asia/Seoul"),
+    "울산": ("35.5384", "129.3114", "Asia/Seoul"),
+    "세종": ("36.4800", "127.2890", "Asia/Seoul"),
+    "제주": ("33.4996", "126.5312", "Asia/Seoul"),
+    "기타 지역": ("", "", ""),
+}
 
 
 def _query_period_limit_error(start_raw: str, end_raw: str) -> str | None:
@@ -107,83 +131,82 @@ def _render_income_result(income: dict, query_days: int) -> None:
 
 st.set_page_config(page_title="돈 버는 운", page_icon=":material/savings:")
 st.title("돈 버는 운")
-st.caption("연봉 인상 효력일과 성과급 실제 지급일을 기존 H1·H2 기준으로 대조합니다.")
+st.caption("연봉이 올랐던 날 또는 성과급을 실제로 받은 날을 확인합니다.")
 st.warning(
-    "실제 사례 검증 중 — 연봉 인상 적격 사례 1건 · 성과급 실제 지급 적격 사례 0건. "
-    "화면 검수에는 합성 사례를 사용합니다."
+    "실제 사례 검증 중 — 연봉 인상 1건 · 성과급 0건."
 )
 st.info(
-    "계산을 위해 출생일시·출생지·사건 날짜가 Streamlit 호스팅 서버로 전송됩니다. "
-    "앱 코드는 입력·결과를 파일이나 데이터베이스에 저장하거나 캐시하지 않습니다. "
-    "입력 위젯 값은 세션이 유지되는 동안 메모리에 남을 수 있으며, 호스팅 플랫폼의 "
-    "운영·로그 처리는 해당 플랫폼 정책을 따릅니다."
+    "입력한 출생일시와 날짜는 계산에만 사용되며 앱에 저장되지 않습니다."
 )
 st.caption(
-    "이 결과는 점성술 계산 기준을 확인하는 참고 정보이며, 소득이나 재정 결과를 예측하거나 "
-    "재무 조언을 제공하지 않습니다."
+    "이 결과는 참고 정보이며 소득이나 재정 결과를 예측하지 않습니다."
 )
 st.caption("요청 제한: 동일 세션에서는 계산을 10초 간격으로만 요청할 수 있습니다.")
 
 event_type = st.selectbox(
-    "소득 사건 유형",
-    ("연봉 인상", "성과급 지급", "기타"),
+    "어떤 일을 확인할까요?",
+    ("연봉이 올랐던 날", "성과급을 실제로 받은 날", "기타"),
     key="income_event_type",
     on_change=_clear_income_reference_date,
 )
+income_event_label = (
+    "연봉 인상" if event_type == "연봉이 올랐던 날"
+    else "성과급 지급" if event_type == "성과급을 실제로 받은 날"
+    else "기타"
+)
 
 with st.form("income_event_form"):
-    st.subheader("출생자료")
+    st.subheader("1. 출생한 사람의 정보")
     birth_left, birth_right = st.columns(2)
     with birth_left:
         birth_date = st.text_input("출생일", placeholder="YYYY-MM-DD")
-        birth_time = st.text_input("현지 출생시각", placeholder="HH:MM")
-        birth_timezone = st.text_input("출생지 시간대", placeholder="예: Asia/Seoul")
+        birth_time = st.text_input("태어난 시각", placeholder="예: 13:30 또는 모르면 비움")
     with birth_right:
-        latitude = st.text_input("출생지 위도", placeholder="예: 37.5665")
-        longitude = st.text_input("출생지 경도", placeholder="예: 126.9780")
-        query_timezone = st.text_input("조회 시간대", placeholder="예: Asia/Seoul")
+        birthplace = st.selectbox("태어난 시·도", tuple(BIRTHPLACE_PRESETS))
+        st.caption("대한민국 기준으로 태어난 지역과 시차를 자동으로 적용합니다.")
+    latitude, longitude, birth_timezone = BIRTHPLACE_PRESETS[birthplace]
+    query_timezone = birth_timezone
 
-    st.subheader("조회 조건")
-    st.caption("공개 운영 부하 제한: 조회 기간은 최대 5개 달력연도입니다.")
+    st.subheader("2. 알아볼 기간")
+    st.caption("조회 기간은 최대 5년입니다.")
     period_left, period_right = st.columns(2)
     with period_left:
-        start_date = st.text_input("조회 시작일", placeholder="YYYY-MM-DD")
-        natal_orb = st.text_input("출생 오브 (도)", value="3.0")
+        start_date = st.text_input("처음 보는 날", placeholder="YYYY-MM-DD")
     with period_right:
-        end_date = st.text_input("조회 종료일", placeholder="YYYY-MM-DD")
-        timing_orb = st.text_input("시기 오브 (도)", value="0.5")
+        end_date = st.text_input("마지막 보는 날", placeholder="YYYY-MM-DD")
 
-    st.subheader("소득 사건")
+    st.subheader("3. 기준이 되는 날짜")
     event_left, event_right = st.columns(2)
     with event_left:
-        notice_date = st.text_input(
-            "통보일 (있으면 YYYY-MM-DD, 미확인 시 비움)",
-            placeholder="선택 입력",
-        )
         reference_label = (
-            "연봉 인상 효력일" if event_type == "연봉 인상"
-            else "성과급 실제 지급일" if event_type == "성과급 지급"
-            else "기타 사건의 기준일 (대조에 사용하지 않음)"
+            "연봉이 실제로 올랐던 날" if income_event_label == "연봉 인상"
+            else "성과급을 실제로 받은 날" if income_event_label == "성과급 지급"
+            else "확인할 기준 날짜"
         )
         reference_date = st.text_input(
             reference_label,
             key="income_reference_date",
-            placeholder="일: YYYY-MM-DD · 월: YYYY-MM · 연도: YYYY",
-            disabled=event_type == "기타",
+            placeholder="YYYY-MM-DD",
+            disabled=income_event_label == "기타",
         )
     with event_right:
-        role = st.text_input("직무", placeholder="선택 입력")
-        decision_date = st.text_input(
-            "결정일 (있으면 YYYY-MM-DD, 미확인 시 비움)",
-            placeholder="선택 입력",
-        )
         date_precision = st.selectbox(
             "기준일 정밀도",
             ("일", "월", "연도", "기간", "미확인"),
+            help="정확한 날을 알고 있다면 '일'을 선택하세요.",
         )
-        event_timezone = st.text_input("사건 근무지 시간대", placeholder="예: Asia/Seoul")
 
-    source_url = st.text_input("사건 날짜 출처 링크", placeholder="선택 입력")
+    with st.expander("잘 몰라도 되는 고급 설정"):
+        natal_orb = st.text_input(
+            "대조 허용 범위",
+            value="3.0",
+            help="일반적으로 기본값 3.0을 그대로 사용합니다.",
+        )
+        timing_orb = st.text_input(
+            "가까운 날짜 허용 범위",
+            value="0.5",
+            help="일반적으로 기본값 0.5를 그대로 사용합니다.",
+        )
     submitted = st.form_submit_button("계산 및 대조", type="primary")
 
 if submitted:
@@ -194,15 +217,10 @@ if submitted:
     else:
         st.session_state["last_calculation_at"] = time.monotonic()
         income_event = {
-            "event_type": event_type,
-            "role": role,
-            "notice_date": notice_date,
-            "decision_date": decision_date,
-            "salary_effective_date": reference_date if event_type == "연봉 인상" else "",
-            "bonus_payment_date": reference_date if event_type == "성과급 지급" else "",
+            "event_type": income_event_label,
+            "salary_effective_date": reference_date if income_event_label == "연봉 인상" else "",
+            "bonus_payment_date": reference_date if income_event_label == "성과급 지급" else "",
             "date_precision": date_precision,
-            "timezone": event_timezone,
-            "source_url": source_url,
         }
         request_data = {
             "birth_date": birth_date,
